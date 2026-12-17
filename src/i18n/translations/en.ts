@@ -9,6 +9,8 @@ export const en = {
     contactUs: "Contact Us",
     blog: "Blog",
     getStarted: "Get Started",
+    professionalMobility: "Professional",
+    partnerships: "Partnerships",
   },
 
   // Hero
@@ -79,7 +81,7 @@ export const en = {
     title: "Your Trusted Advisor in",
     titleHighlight: "Global Education",
     description1:
-      "Power Prestation is a consulting agency specializing in: Academic and professional mobility, University and study abroad advice, Scholarship and internship advice tailored to your profile.",
+      "POWER PRESTATION is a consulting agency specializing in academic and professional mobility, dedicated to guidance, talent support, and the development of international cooperation.",
     description2:
       "Our vision is to support students and researchers throughout their academic and professional journeys abroad, providing comprehensive guidance that opens doors to opportunities worldwide.",
     highlights: [
@@ -91,6 +93,30 @@ export const en = {
     ],
     yearsOfExcellence: "Years of Excellence",
     learnMore: "Learn More About Us",
+  },
+
+  // Professional Mobility & International Cooperation
+  professionalMobility: {
+    badge: "Professional Mobility",
+    title: "Professional Mobility and",
+    titleHighlight: "International Cooperation",
+    body: "We inform, guide, and support professionals in building their international mobility projects. We help identify collaboration opportunities between talents from Cameroon and Central Africa and international organizations, in compliance with applicable regulations and in coordination with the relevant partners. Our work is grounded in guidance, advice, support, and the preparation of professional mobility projects.",
+  },
+
+  // Partnerships & International Cooperation
+  partnerships: {
+    badge: "Partnerships",
+    title: "Partnerships and",
+    titleHighlight: "International Cooperation",
+    body: "POWER PRESTATION seeks to develop cooperative relationships with educational institutions, economic development organizations, institutions, and international companies. Our ambition is to help promote the skills available in Cameroon and Central Africa through information sharing, cooperation projects, and initiatives that foster academic and professional mobility. We favor lasting collaborations built on trust, quality of support, and compliance with applicable regulations.",
+    contact: {
+      title: "Institutional and professional partners",
+      description:
+        "Do you represent an institution, an organization, or a company? Let's discuss a collaboration opportunity.",
+      emailLabel: "Partnerships email",
+      phoneLabel: "Phone",
+      cta: "Get in touch",
+    },
   },
 
   // How It Works

@@ -9,6 +9,8 @@ export const fr = {
     contactUs: "Nous Contacter",
     blog: "Blog",
     getStarted: "Commencer",
+    professionalMobility: "Mobilité Pro",
+    partnerships: "Partenariats",
   },
 
   // Hero
@@ -80,7 +82,7 @@ export const fr = {
     title: "Votre Conseiller de Confiance pour",
     titleHighlight: "l'Éducation Mondiale",
     description1:
-      "Power Prestation est une agence de conseil spécialisée dans : la mobilité académique et professionnelle, les conseils universitaires et d'études à l'étranger, les conseils en bourses et stages adaptés à votre profil.",
+      "POWER PRESTATION est une agence de conseil en mobilité académique et professionnelle, dédiée à l'orientation, à l'accompagnement des talents et au développement de coopérations internationales.",
     description2:
       "Notre vision est d'accompagner les étudiants et chercheurs tout au long de leurs parcours académiques et professionnels à l'étranger, en fournissant un accompagnement complet qui ouvre les portes aux opportunités dans le monde entier.",
     highlights: [
@@ -92,6 +94,30 @@ export const fr = {
     ],
     yearsOfExcellence: "Années d'Excellence",
     learnMore: "En Savoir Plus",
+  },
+
+  // Professional Mobility & International Cooperation
+  professionalMobility: {
+    badge: "Mobilité professionnelle",
+    title: "Mobilité professionnelle et",
+    titleHighlight: "coopération internationale",
+    body: "Nous informons, orientons et accompagnons les professionnels dans la construction de leurs projets de mobilité internationale. Nous facilitons l'identification de perspectives de collaboration entre les talents du Cameroun et d'Afrique centrale et les organisations internationales, dans le respect des réglementations applicables et en coordination avec les partenaires concernés. Nos actions s'inscrivent dans l'orientation, le conseil, l'accompagnement et la préparation des projets de mobilité professionnelle.",
+  },
+
+  // Partnerships & International Cooperation
+  partnerships: {
+    badge: "Partenariats",
+    title: "Partenariats et",
+    titleHighlight: "coopération internationale",
+    body: "POWER PRESTATION souhaite développer des relations de coopération avec les établissements d'enseignement, les organismes de développement économique, les institutions et les entreprises internationales. Notre ambition est de contribuer à la valorisation des compétences disponibles au Cameroun et en Afrique centrale, à travers des échanges d'informations, des projets de coopération et des initiatives favorisant la mobilité académique et professionnelle. Nous privilégions des collaborations durables, fondées sur la confiance, la qualité de l'accompagnement et le respect des réglementations applicables.",
+    contact: {
+      title: "Partenaires institutionnels et professionnels",
+      description:
+        "Vous représentez un établissement, une institution ou une entreprise ? Échangeons sur une opportunité de collaboration.",
+      emailLabel: "Email partenariats",
+      phoneLabel: "Téléphone",
+      cta: "Nous écrire",
+    },
   },
 
   // How It Works

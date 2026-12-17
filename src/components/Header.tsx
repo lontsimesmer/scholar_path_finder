@@ -96,6 +96,11 @@ const Header = () => {
     { href: homeAnchor("#services"), label: t.nav.services },
     { href: homeAnchor("#about"), label: t.nav.aboutUs },
     {
+      href: homeAnchor("#professional-mobility"),
+      label: t.nav.professionalMobility,
+    },
+    { href: homeAnchor("#partnerships"), label: t.nav.partnerships },
+    {
       href: homeAnchor("#how-it-works"),
       label: t.nav.howItWorks,
     },

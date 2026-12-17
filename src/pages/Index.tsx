@@ -3,6 +3,8 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import About from "@/components/About";
+import ProfessionalMobility from "@/components/ProfessionalMobility";
+import Partnerships from "@/components/Partnerships";
 import HowItWorks from "@/components/HowItWorks";
 import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
@@ -58,6 +60,14 @@ const Index = () => {
           </ScrollReveal>
         </div>
 
+        <div className="relative">
+          {/* Transition Services (White) -> Professional Mobility (Secondary/20) */}
+          <div className="absolute inset-x-0 -top-24 h-24 bg-gradient-to-t from-secondary/20 to-transparent pointer-events-none" />
+          <ScrollReveal animation="slide-up">
+            <ProfessionalMobility />
+          </ScrollReveal>
+        </div>
+
         <ScrollReveal animation="slide-up" delay={100}>
           <HowItWorks />
         </ScrollReveal>
@@ -73,6 +83,14 @@ const Index = () => {
           <FAQ />
         </ScrollReveal>
 
+        <div className="relative bg-navy/5">
+          {/* Transition FAQ (White) -> Partnerships (Navy/5) */}
+          <div className="absolute inset-x-0 -top-24 h-24 bg-gradient-to-t from-navy/5 to-transparent pointer-events-none" />
+          <ScrollReveal animation="fade-in">
+            <Partnerships />
+          </ScrollReveal>
+        </div>
+
         <div className="relative">
           {/* Subtle blend to Contact */}
           <div className="absolute inset-x-0 -top-24 h-24 bg-gradient-to-t from-white to-transparent pointer-events-none" />
@@ -82,11 +100,7 @@ const Index = () => {
         </div>
       </main>
 
-      <div className="relative">
-        {/* Crucial Transition: Contact (White) -> Footer (Deep Navy) */}
-        <div className="absolute inset-x-0 -top-32 h-32 bg-gradient-to-t from-navy to-transparent pointer-events-none z-10" />
-        <Footer />
-      </div>
+      <Footer />
     </div>
   );
 };
