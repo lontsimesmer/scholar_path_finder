@@ -93,16 +93,19 @@ const Header = () => {
     isHomePage ? anchor : `${homePath}${anchor}`;
 
   const navLinks = [
-    { href: homeAnchor("#services"), label: t.nav.services },
     { href: homeAnchor("#about"), label: t.nav.aboutUs },
+    { href: homeAnchor("#services"), label: t.nav.services },
     {
       href: homeAnchor("#professional-mobility"),
       label: t.nav.professionalMobility,
     },
+    { href: homeAnchor("#talent-sourcing"), label: t.nav.talentSourcing },
     { href: homeAnchor("#partnerships"), label: t.nav.partnerships },
+    // Kept in the mobile menu only: the inline bar has no room for it.
     {
       href: homeAnchor("#how-it-works"),
       label: t.nav.howItWorks,
+      mobileOnly: true,
     },
     { href: homeAnchor("#faq"), label: t.nav.faq },
     { href: localized("/blog"), label: t.nav.blog, isInternal: true },
@@ -135,9 +138,9 @@ const Header = () => {
               </div>
             </Link>
 
-            <div className="hidden xl:flex flex-1 justify-center px-2">
+            <div className="hidden 2xl:flex flex-1 justify-center px-2">
               <nav className="flex items-center rounded-full border border-border/40 bg-secondary/40 px-1 py-1 shadow-sm min-w-max">
-                {navLinks.map((link) =>
+                {navLinks.filter((link) => !link.mobileOnly).map((link) =>
                   link.isInternal ? (
                     <Link
                       key={link.href}
@@ -201,7 +204,7 @@ const Header = () => {
                 <a href={homeAnchor("#contact")}>{t.nav.contactUs}</a>
               </Button>
 
-              <div className="xl:hidden">
+              <div className="2xl:hidden">
                 <button
                   type="button"
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/55 text-foreground shadow-soft backdrop-blur-sm"
@@ -218,11 +221,11 @@ const Header = () => {
         {isMenuOpen && (
           <>
             <div
-              className="fixed inset-0 z-[9998] pointer-events-auto bg-transparent xl:hidden"
+              className="fixed inset-0 z-[9998] pointer-events-auto bg-transparent 2xl:hidden"
               onClick={() => setIsMenuOpen(false)}
               aria-hidden="true"
             />
-            <div className="fixed inset-x-4 top-[5.5rem] z-[9999] backdrop-blur-xl bg-white/62 xl:hidden animate-fade-in">
+            <div className="fixed inset-x-4 top-[5.5rem] z-[9999] backdrop-blur-xl bg-white/62 2xl:hidden animate-fade-in">
               <div className="rounded-[0.9rem] border border-white/70 bg-white/85 p-4 shadow-medium backdrop-blur-xl">
                 <nav className="flex flex-col gap-2">
                   {navLinks.map((link) =>

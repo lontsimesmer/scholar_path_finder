@@ -9,6 +9,7 @@ import {
 import { useLocalizedPath } from "@/hooks/use-localized-path";
 import { useLanguage } from "@/i18n/language";
 import BrandMark from "@/components/BrandMark";
+import { buildMailtoHref, COMPANY_EMAIL } from "@/lib/company";
 
 const TikTokIcon = ({ className }: { className?: string }) => (
   <svg
@@ -60,8 +61,8 @@ const Footer = () => {
     {
       icon: Mail,
       label: t.contact.info.email,
-      value: "powerprestationint@gmail.com",
-      href: "mailto:powerprestationint@gmail.com",
+      value: COMPANY_EMAIL,
+      href: buildMailtoHref(COMPANY_EMAIL),
     },
     {
       icon: Phone,

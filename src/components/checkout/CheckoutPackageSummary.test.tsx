@@ -30,9 +30,9 @@ describe("CheckoutPackageSummary", () => {
     expect(screen.getByText("XAF")).toBeInTheDocument();
     expect(screen.getByText("Un expert vous accompagne")).toBeInTheDocument();
     expect(screen.getByText("Questions reponses")).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "powerprestationint@gmail.com" })).toHaveAttribute(
+    expect(screen.getByRole("link", { name: "powerprestation@gmail.com" })).toHaveAttribute(
       "href",
-      "mailto:powerprestationint@gmail.com",
+      "mailto:powerprestation@gmail.com",
     );
     expect(screen.getByRole("link", { name: "+(237)674819411" })).toHaveAttribute(
       "href",

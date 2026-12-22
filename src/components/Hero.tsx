@@ -1,25 +1,28 @@
 import {
   ArrowRight,
   Award,
-  CheckCircle2,
+  Briefcase,
   Globe,
   GraduationCap,
+  Handshake,
   ShieldCheck,
   Sparkles,
+  Users,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import BrandMark from "@/components/BrandMark";
 import { useLanguage } from "@/i18n/language";
 import heroBg from "@/assets/hero-bg.jpg";
-import { cn } from "@/lib/utils";
+import { getCompanyYearsOfExistence } from "@/lib/company";
 
 const Hero = () => {
   const { t } = useLanguage();
 
-  const focusAreas = [
-    t.services.items.universitySelection.title,
-    t.services.items.scholarship.title,
-    t.services.items.visa.title,
+  const domains = [
+    { href: "#services", icon: GraduationCap, label: t.hero.domains.academicMobility },
+    { href: "#professional-mobility", icon: Briefcase, label: t.hero.domains.professionalMobility },
+    { href: "#talent-sourcing", icon: Users, label: t.hero.domains.talentSourcing },
+    { href: "#partnerships", icon: Handshake, label: t.hero.domains.cooperation },
   ];
 
   const journey = [
@@ -29,7 +32,11 @@ const Hero = () => {
   ];
 
   const stats = [
-    { icon: Globe, value: "05+", label: t.hero.stats.countries },
+    {
+      icon: Globe,
+      value: String(getCompanyYearsOfExistence()).padStart(2, "0"),
+      label: t.hero.stats.countries,
+    },
     { icon: GraduationCap, value: "250+", label: t.hero.stats.studentsPlaced },
     { icon: Award, value: "95%", label: t.hero.stats.successRate },
   ];
@@ -62,7 +69,31 @@ const Hero = () => {
               </p>
             </div>
 
-            <div className="mt-12 flex flex-col items-stretch gap-4 sm:flex-row sm:items-center animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-200">
+            <nav
+              aria-label={t.hero.domainsTitle}
+              className="mt-10 animate-in fade-in slide-in-from-bottom-3 duration-1000 delay-100"
+            >
+              <p className="text-xs font-bold uppercase tracking-widest text-muted-foreground/70">
+                {t.hero.domainsTitle}
+              </p>
+              <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+                {domains.map((domain) => (
+                  <li key={domain.href}>
+                    <a
+                      href={domain.href}
+                      className="group flex h-full items-center gap-3 rounded-2xl border border-border/50 bg-white/80 px-4 py-3 text-sm font-semibold text-foreground/80 shadow-soft transition-colors hover:border-primary/30 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    >
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-primary/10 bg-primary/5 text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+                        <domain.icon className="h-4 w-4" aria-hidden="true" />
+                      </span>
+                      {domain.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
+            <div className="mt-10 flex flex-col items-stretch gap-4 sm:flex-row sm:items-center animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-200">
               <Button
                 variant="hero"
                 size="xl"
@@ -86,7 +117,7 @@ const Hero = () => {
                 asChild
                 className="w-full sm:w-auto text-foreground/70 hover:text-primary hover:bg-primary/5"
               >
-                <a href="#services" className="flex justify-center w-full">
+                <a href="#about" className="flex justify-center w-full">
                   {t.hero.ctaSecondary}
                 </a>
               </Button>

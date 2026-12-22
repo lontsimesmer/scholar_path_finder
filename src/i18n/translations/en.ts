@@ -1,7 +1,7 @@
 export const en = {
   // Header
   nav: {
-    services: "Services",
+    services: "Academic",
     aboutUs: "About Us",
     howItWorks: "How It Works",
     testimonials: "Testimonials",
@@ -10,18 +10,26 @@ export const en = {
     blog: "Blog",
     getStarted: "Get Started",
     professionalMobility: "Professional",
+    talentSourcing: "Sourcing",
     partnerships: "Partnerships",
   },
 
   // Hero
   hero: {
-    badge: "Your Gateway to Global Education",
-    title: "Transform Your Academic Dreams Into",
-    titleHighlight: "Global Reality",
+    badge: "Advice · Guidance · Support",
+    title: "Advice and support in academic",
+    titleHighlight: "and professional mobility",
     subtitle:
-      "Expert guidance for students seeking world-class education abroad. From university selection to scholarship applications, we're with you every step of the way.",
+      "Talent sourcing and international cooperation: POWER PRESTATION supports individual and institutional projects between Cameroon, Central Africa and international partners.",
     ctaPrimary: "Start Your Journey",
-    ctaSecondary: "Explore Services",
+    ctaSecondary: "Discover Power Prestation",
+    domainsTitle: "Our areas of expertise",
+    domains: {
+      academicMobility: "Academic mobility",
+      professionalMobility: "Professional mobility",
+      talentSourcing: "Talent sourcing",
+      cooperation: "International cooperation and partnerships",
+    },
     advisoryLabel: "Tailored academic advisory",
     roadmapTitle: "Your admission roadmap",
     roadmapCopy: "A clear process from profile review to a strong application strategy.",
@@ -37,7 +45,7 @@ export const en = {
 
   // Services
   services: {
-    badge: "Our Services",
+    badge: "Academic Mobility",
     title: "Comprehensive Support for Your",
     titleHighlight: "Academic Journey",
     subtitle:
@@ -78,12 +86,15 @@ export const en = {
   // About
   about: {
     badge: "About Us",
-    title: "Your Trusted Advisor in",
-    titleHighlight: "Global Education",
+    title: "Advice, guidance and",
+    titleHighlight: "support",
+    // {years} is replaced at render time from the founding year (2020).
+    founded: "Cameroonian company founded in 2020 · {years} years in business",
     description1:
-      "POWER PRESTATION is a consulting agency specializing in academic and professional mobility, dedicated to guidance, talent support, and the development of international cooperation.",
+      "POWER PRESTATION is an advisory, guidance and support company working in academic and professional mobility, talent sourcing and the development of international cooperation.",
     description2:
-      "Our vision is to support students and researchers throughout their academic and professional journeys abroad, providing comprehensive guidance that opens doors to opportunities worldwide.",
+      "Based in Cameroon, it supports individual and institutional projects and fosters relations between Cameroon, Central Africa and international partners.",
+    imageAlt: "Professional discussion between two advisors in an office",
     highlights: [
       "Personalized guidance tailored to your unique profile",
       "Expert team with international education experience",
@@ -91,31 +102,73 @@ export const en = {
       "End-to-end support from application to arrival",
       "Proven track record with 95% success rate",
     ],
-    yearsOfExcellence: "Years of Excellence",
     learnMore: "Learn More About Us",
   },
 
-  // Professional Mobility & International Cooperation
-  professionalMobility: {
-    badge: "Professional Mobility",
-    title: "Professional Mobility and",
-    titleHighlight: "International Cooperation",
-    body: "We inform, guide, and support professionals in building their international mobility projects. We help identify collaboration opportunities between talents from Cameroon and Central Africa and international organizations, in compliance with applicable regulations and in coordination with the relevant partners. Our work is grounded in guidance, advice, support, and the preparation of professional mobility projects.",
+  // Direct email contact shared by the professional rubrics
+  directContact: {
+    label: "Direct contact",
+    hint: "Your email app will open with the subject already filled in.",
   },
 
-  // Partnerships & International Cooperation
-  partnerships: {
-    badge: "Partnerships",
-    title: "Partnerships and",
-    titleHighlight: "International Cooperation",
-    body: "POWER PRESTATION seeks to develop cooperative relationships with educational institutions, economic development organizations, institutions, and international companies. Our ambition is to help promote the skills available in Cameroon and Central Africa through information sharing, cooperation projects, and initiatives that foster academic and professional mobility. We favor lasting collaborations built on trust, quality of support, and compliance with applicable regulations.",
+  // Professional Mobility
+  professionalMobility: {
+    badge: "Professional Mobility",
+    title: "Professional",
+    titleHighlight: "Mobility",
+    paragraphs: [
+      "POWER PRESTATION offers advice, guidance, preparation and support services to people who wish to develop an international professional mobility project.",
+      "Our role is to inform candidates, support them in preparing their projects and facilitate their exchanges with the partners concerned, in compliance with applicable regulations.",
+    ],
+    imageAlt: "Professional guidance interview between two men at a desk",
     contact: {
-      title: "Institutional and professional partners",
-      description:
-        "Do you represent an institution, an organization, or a company? Let's discuss a collaboration opportunity.",
-      emailLabel: "Partnerships email",
+      prompt: "Would you like information about our professional mobility support?",
+      subject: "Support request – Professional mobility",
+    },
+  },
+
+  // Talent Sourcing
+  talentSourcing: {
+    badge: "Talent Sourcing",
+    title: "Talent",
+    titleHighlight: "Sourcing",
+    paragraphs: [
+      "POWER PRESTATION supports international companies and partners in identifying and pre-selecting skilled and unskilled profiles in Cameroon and Central Africa.",
+      "The company has a large pool of candidates and offers skills identification, preliminary profile assessment and support for exchanges with partners.",
+      "These activities are carried out in compliance with applicable regulations.",
+    ],
+    imageAlt: "Reviewing an application file during an interview",
+    contact: {
+      prompt: "Do you represent a company looking for talent?",
+      subject: "Partnership request – Talent sourcing",
+    },
+  },
+
+  // International Cooperation & Partnerships
+  partnerships: {
+    badge: "International Cooperation",
+    title: "International Cooperation and",
+    titleHighlight: "Partnerships",
+    strands: {
+      development: {
+        title: "Developing international partnerships",
+        paragraphs: [
+          "POWER PRESTATION facilitates cooperative relationships with foreign educational institutions, training organizations, companies and institutions.",
+          "These collaborations may cover academic mobility, skills development, professional mobility and joint projects.",
+        ],
+      },
+      representation: {
+        title: "Representation and support for foreign institutions",
+        paragraphs: [
+          "POWER PRESTATION supports foreign institutions, companies and organizations wishing to develop their presence, relations or activities in Cameroon and Central Africa.",
+          "Depending on the agreements reached, this support may include finding local partners, promoting programs, coordinating projects and institutional representation.",
+        ],
+      },
+    },
+    contact: {
+      prompt: "Would you like to propose a partnership or develop a cooperation with POWER PRESTATION?",
+      subject: "International cooperation proposal",
       phoneLabel: "Phone",
-      cta: "Get in touch",
     },
   },
 
@@ -1642,9 +1695,9 @@ export const en = {
     home: {
       title: "Study Abroad Consulting from Cameroon | Scholarships, Visas & Universities",
       description:
-        "Power Prestation helps Cameroonian students study abroad: university selection, scholarship applications, student visas and international internships. Book a consultation in Yaoundé.",
+        "Power Prestation, a Cameroonian advisory and support company: academic mobility (universities, scholarships, visas), professional mobility, talent sourcing and international cooperation. Yaoundé.",
       keywords:
-        "study abroad Cameroon, scholarship consulting, student visa, university selection, international internships, Yaoundé",
+        "study abroad Cameroon, scholarship consulting, student visa, university selection, professional mobility, talent sourcing, international cooperation, Yaoundé",
     },
     startProcedure: {
       title: "Start Your Procedure",

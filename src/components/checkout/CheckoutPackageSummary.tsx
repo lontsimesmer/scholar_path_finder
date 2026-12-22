@@ -1,6 +1,7 @@
 import { Check, ChevronDown, Shield } from "lucide-react";
 
 import { Card, CardContent } from "@/components/ui/card";
+import { buildMailtoHref, COMPANY_EMAIL } from "@/lib/company";
 
 interface CheckoutPackageSummaryProps {
   benefits: {
@@ -96,8 +97,8 @@ export const CheckoutPackageSummary = ({
         <ChevronDown className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
       </summary>
       <div className="mt-4 flex flex-col gap-2 border-t border-border/50 pt-4 text-sm font-medium">
-        <a href="mailto:powerprestationint@gmail.com" className="break-all text-primary hover:underline">
-          powerprestationint@gmail.com
+        <a href={buildMailtoHref(COMPANY_EMAIL)} className="break-all text-primary hover:underline">
+          {COMPANY_EMAIL}
         </a>
         <a href="tel:+237674819411" className="text-primary hover:underline">
           +(237)674819411

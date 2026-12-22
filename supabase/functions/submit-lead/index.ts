@@ -558,7 +558,7 @@ const handler = async (req: Request): Promise<Response> => {
     await sendEmailIfConfigured(
       {
         to: [normalizedEmail],
-        replyTo: "powerprestationint@gmail.com",
+        replyTo: "powerprestation@gmail.com",
         subject: "Welcome to Power Prestation - Your Academic Journey Starts Here!",
         html: generateWelcomeEmail(normalizedName, checkoutUrl),
       },
