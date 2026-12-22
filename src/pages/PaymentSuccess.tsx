@@ -8,6 +8,7 @@ import { useLanguage } from "@/i18n/language";
 import { useLocalizedPath } from "@/hooks/use-localized-path";
 import { supabase } from "@/integrations/supabase/client";
 import { createLogger, getErrorMessage } from "@/lib/logger";
+import { buildMailtoHref, COMPANY_EMAIL } from "@/lib/company";
 import { cn } from "@/lib/utils";
 
 type PaymentState = "loading" | "success" | "pending" | "error";
@@ -274,10 +275,10 @@ const PaymentSuccess = () => {
             <p className="text-sm text-muted-foreground">{t.paymentSuccess.contactPrompt}</p>
             <div className="mt-3 flex flex-col items-center justify-center gap-2 sm:flex-row sm:gap-4">
               <a
-                href="mailto:powerprestationint@gmail.com"
+                href={buildMailtoHref(COMPANY_EMAIL)}
                 className="break-all font-medium text-primary hover:underline"
               >
-                powerprestationint@gmail.com
+                {COMPANY_EMAIL}
               </a>
               <span className="hidden text-muted-foreground sm:inline">|</span>
               <a href="tel:+237674819411" className="font-medium text-primary hover:underline">

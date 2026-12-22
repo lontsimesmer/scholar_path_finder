@@ -4,7 +4,7 @@ interface SectionHeadingProps {
   badge: string;
   title: string;
   highlight: string;
-  subtitle: string;
+  subtitle?: string;
   align?: "left" | "center";
   inverse?: boolean;
   className?: string;
@@ -45,7 +45,9 @@ const SectionHeading = ({
           {title}
           <span className={cn(inverse ? "text-accent" : "text-primary")}> {highlight}</span>
         </h2>
-        <p className={cn("section-copy", inverse && "text-navy-foreground/70")}>{subtitle}</p>
+        {subtitle ? (
+          <p className={cn("section-copy", inverse && "text-navy-foreground/70")}>{subtitle}</p>
+        ) : null}
       </div>
     </div>
   );

@@ -1,3 +1,4 @@
+import { COMPANY_EMAIL, COMPANY_FOUNDING_YEAR } from "@/lib/company";
 import { SITE_URL } from "@/lib/site";
 export { SITE_URL };
 
@@ -9,7 +10,7 @@ const SOCIAL_PROFILES = [
 ];
 
 const CONTACT = {
-  email: "powerprestationint@gmail.com",
+  email: COMPANY_EMAIL,
   telephone: "+237674819411",
 };
 
@@ -26,6 +27,7 @@ export const buildOrganizationSchema = () => ({
   name: "Power Prestation",
   url: SITE_URL,
   logo: `${SITE_URL}/favicon.png`,
+  foundingDate: String(COMPANY_FOUNDING_YEAR),
   email: CONTACT.email,
   telephone: CONTACT.telephone,
   sameAs: SOCIAL_PROFILES,
