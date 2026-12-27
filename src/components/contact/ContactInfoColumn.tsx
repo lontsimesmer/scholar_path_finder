@@ -2,6 +2,7 @@ import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
 
 import SectionHeading from "@/components/SectionHeading";
 import { useLanguage } from "@/i18n/language";
+import { buildMailtoHref, COMPANY_EMAIL } from "@/lib/company";
 import { ContactInfoItem } from "@/lib/contact";
 
 function buildContactInfo(
@@ -14,8 +15,8 @@ function buildContactInfo(
     {
       icon: Mail,
       label: emailLabel,
-      value: "powerprestationint@gmail.com",
-      href: "mailto:powerprestationint@gmail.com",
+      value: COMPANY_EMAIL,
+      href: buildMailtoHref(COMPANY_EMAIL),
     },
     {
       icon: Phone,

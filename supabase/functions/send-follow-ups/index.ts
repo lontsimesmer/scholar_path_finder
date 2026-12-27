@@ -104,7 +104,7 @@ const handler = async (req: Request): Promise<Response> => {
 
         await resend.emails.send({
           from: "Power Prestation <noreply@powerprestation.ca>",
-          replyTo: "powerprestationint@gmail.com",
+          replyTo: "powerprestation@gmail.com",
           to: [lead.email],
           subject,
           html: generateNurturingEmail(lead.name, checkoutUrl, dayNumber),

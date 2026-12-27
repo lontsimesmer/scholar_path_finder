@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { useSEO } from "@/hooks/use-seo";
 import { useLocalizedPath } from "@/hooks/use-localized-path";
 import { useLanguage } from "@/i18n/language";
+import { COMPANY_EMAIL } from "@/lib/company";
 
 const LegalDocument = () => {
   const navigate = useNavigate();
@@ -93,7 +94,7 @@ const LegalDocument = () => {
                     {t.legal.contactTitle}
                   </h2>
                   <div className="mt-3 space-y-2 text-sm leading-7 text-muted-foreground">
-                    <p className="break-all">powerprestationint@gmail.com</p>
+                    <p className="break-all">{COMPANY_EMAIL}</p>
                     <p>+(237)674819411</p>
                     <p>FOUDA, derrière le FNE-Yaoundé</p>
                   </div>
